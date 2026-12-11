@@ -139,6 +139,7 @@ export default function Home() {
           aria-label="Travel Agency Hero Banner"
           className="relative z-10 w-full min-h-[460px] sm:min-h-[500px] lg:h-[500px] xl:h-[540px] flex items-center overflow-hidden select-none"
         >
+          <div><h1>This is working for auto deploy</h1></div>
           {/* Animated Background Image Slider with smooth cross-fade */}
           <div className="absolute inset-0 w-full h-full overflow-hidden">
             <AnimatePresence mode="sync">
