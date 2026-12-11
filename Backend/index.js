@@ -9,6 +9,7 @@ import morgan from "morgan";
 dotenv.config({ path: "./.env" });
 
 const app = express();
+app.set("trust proxy", 1);
 const port = process.env.PORT || 4000;
 const isProduction = process.env.NODE_ENV === "production";
 
